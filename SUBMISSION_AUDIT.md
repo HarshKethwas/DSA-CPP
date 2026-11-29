@@ -54,3 +54,11 @@
 - Java and MySQL solutions are outside the scope of this C++ DSA repository.
 
 These omissions are intentional. The index will be enriched only when the missing metadata can be verified.
+
+## Topic metadata enrichment
+
+- Topic tags matched by exact problem slug against the cached LeetCode topic-tag mapping maintained in [sahilforkshere/leetcode-topicwise-interview-questions](https://github.com/sahilforkshere/leetcode-topicwise-interview-questions).
+- Source cache size at the time of enrichment: 3,985 problem slugs.
+- Coverage in this repository: **288/288 problem slugs matched**.
+- The source project's README attributes these cached tags to LeetCode's official topic tags via public GraphQL.
+- Difficulty remains pending because it was not present in the original submission export and has not yet been independently matched for all problems.
