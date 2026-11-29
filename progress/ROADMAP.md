@@ -11,8 +11,10 @@
 
 ## Next curation milestones
 
-- [ ] Verify LeetCode topic tags and difficulty for every indexed problem.
-- [ ] Add a topic field to `PROBLEM_INDEX.csv`.
+- [x] Map LeetCode topic tags for all 288 indexed problems using exact problem slugs.
+- [x] Add multi-topic labels to `PROBLEM_INDEX.csv`.
+- [x] Generate `TOPIC_INDEX.md` for topic-wise browsing.
+- [ ] Verify difficulty labels for every indexed problem.
 - [ ] Group solutions into topic folders once metadata is verified.
 - [ ] Review selected solutions for readability, correctness assumptions, and edge cases.
 - [ ] Add concise explanations and time/space complexity for showcase problems.
