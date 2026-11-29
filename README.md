@@ -54,6 +54,7 @@ DSA-CPP/
 
 - [Problem index (GitHub-rendered)](PROBLEM_INDEX.md)
 - [Problem index (CSV)](PROBLEM_INDEX.csv)
+- [Topic-wise index](TOPIC_INDEX.md)
 - [Submission audit and export statistics](SUBMISSION_AUDIT.md)
 - [Progress and maintenance roadmap](progress/ROADMAP.md)
 
@@ -61,9 +62,11 @@ Each solution file is named with its LeetCode problem ID and slug. The index lin
 
 ## Topics and difficulty labels
 
-The supplied export contains problem IDs, slugs, submission status, language, timestamps, and file paths. It does **not** contain LeetCode difficulty ratings or topic tags.
+All **288/288 solutions** now have topic tags mapped by exact LeetCode problem slug. See the [topic-wise index](TOPIC_INDEX.md) to browse problems by their LeetCode tags; a problem may appear under multiple topics.
 
-For accuracy, topic and difficulty labels are not inferred from filenames. The next curation step is to enrich the index with verified problem metadata and then group solutions into topic areas such as arrays, strings, hashing, binary search, linked lists, trees, graphs, greedy algorithms, backtracking, and dynamic programming.
+The tag mapping comes from the cached LeetCode topic-tag list maintained in [sahilforkshere/leetcode-topicwise-interview-questions](https://github.com/sahilforkshere/leetcode-topicwise-interview-questions). Its README attributes the tags to LeetCode's public GraphQL data. The cache contains 3,985 problem slugs, and all 288 slugs in this repository matched.
+
+Difficulty is intentionally marked as pending verification. It was not included in the original submission export and will be added only after a complete, cross-checked metadata match.
 
 ## Notes on code format
 
